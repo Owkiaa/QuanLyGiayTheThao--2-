@@ -1,0 +1,19 @@
+[
+    {
+        "id": "u1765180914",
+        "username": "aa",
+        "password": "aa",
+        "fullname": "aa",
+        "role": "admin"
+    },
+    {
+        "id": "u1765181021",
+        "username": "aaa",
+        "password": "aaa",
+        "fullname": "Tài Gay",
+        "role": "user",
+        "phone": "0367218284",
+        "address": "Củ Chi",
+        "avatar": "avatars/aaa_1765284919.png"
+    }
+]

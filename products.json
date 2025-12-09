@@ -1,0 +1,24 @@
+[
+    {
+        "id": "p1765181006",
+        "code": "SP01",
+        "name": "Li-Ning Saga II Pro",
+        "category": "Li-Ning",
+        "sport": "Cầu lông",
+        "quantity": 2,
+        "price": 4000000,
+        "discount": 0,
+        "image": "images\\img_1765181006.jpg"
+    },
+    {
+        "id": 1765284221,
+        "code": "SP02",
+        "name": "Adidas Predator Elite",
+        "category": "Adidas",
+        "sport": "Bóng đá",
+        "quantity": 2,
+        "price": 6000000,
+        "discount": 0,
+        "image": "images/img_1765284221.png"
+    }
+]

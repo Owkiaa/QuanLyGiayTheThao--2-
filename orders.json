@@ -1,0 +1,51 @@
+[
+    {
+        "id": "OD1765181513",
+        "customer": "aa",
+        "username": "aaa",
+        "items": [
+            "Li-Ning Saga II Pro"
+        ],
+        "total": 4000000,
+        "status": "Đã giao",
+        "date": "2025-12-08 00:11:53"
+    },
+    {
+        "id": "OD1765284451",
+        "customer": "aa",
+        "username": "aaa",
+        "items": [
+            "Li-Ning Saga II Pro",
+            "Adidas Predator Elite"
+        ],
+        "total": 10000000,
+        "status": "Đã giao",
+        "date": "2025-12-09 19:47:31"
+    },
+    {
+        "id": "OD1765285763",
+        "customer": "aa",
+        "username": "aaa",
+        "phone": "0367218284",
+        "address": "Củ Chi",
+        "items": [
+            "Adidas Predator Elite",
+            "Li-Ning Saga II Pro"
+        ],
+        "item_details": [
+            {
+                "id": 1765284221,
+                "name": "Adidas Predator Elite",
+                "price": 6000000
+            },
+            {
+                "id": "p1765181006",
+                "name": "Li-Ning Saga II Pro",
+                "price": 4000000
+            }
+        ],
+        "total": 10000000,
+        "status": "Chờ xác nhận",
+        "date": "2025-12-09 20:09:23"
+    }
+]
